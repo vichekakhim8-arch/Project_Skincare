@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body{
+      width: 100%;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(90deg,rgb(156, 34, 160),rgb(219, 93, 173));
+      background-image: url("https://i.pinimg.com/originals/94/b0/0f/94b00fd149407019b732622d57ab06d3.gif");
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center;
+      overflow: hidden;
+    }
+    .login{
+      width: 60%;
+      height: 600px;
+      background-color: gray;
+      display: flex;
+      border-radius: 2rem 2rem 0rem 0rem;
+      overflow: hidden;
+    }
+    .login>.left{
+      width: 50%;
+      height: 100%;
+      background-color: red;
+    }
+    .login>.left>img{
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .login>.right{
+      width: 50%;
+      height: 100%;
+      background-color: rgba(255, 255, 255, 255);
+      backdrop-filter: blur(15px);
+      -webkit-backdrop-filter: blur(15px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 4rem 0rem;
+      line-height: 3rem;
+    }
+    .right>.input{
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      padding: 0px 3px;
+      gap: 1rem;
+    }
+    .input>input{
+      border: none;
+      outline: none;
+      padding: 20px;
+      border-bottom: 2px solid black;
+      box-shadow: 0px 0px 5px black;
+      color: white;
+      font-size: 1.2rem;
+    }
+    .input>label{
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+    .input>input::placeholder{
+      color: gray;
+      font-size: 1rem;
+    }
+    .input>input:focus{
+      border-bottom: 2px solid rgb(31, 39, 156);
+      background:linear-gradient(90deg,rgb(75, 0, 128) ,rgb(255, 0, 128))
+    }
+    h1{
+      color: rgb(31, 39, 156);
+      font-size: 3rem;
+      font-weight: bold;
+      text-align: center;
+      text-shadow: 0px 5px 10px rgb(77, 77, 77);
+      text-transform: uppercase;
+
+    }
+    .btn{
+      margin-top: 2rem;
+      padding: 0px 3px;
+      padding: 0px 3px;
+    }
+    .btn>a{
+      text-decoration: none;
+      padding: 15px 257px;
+      border: none;
+      border-radius: 1px;
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: white;
+      background: linear-gradient(70deg , rgb(68, 0, 128) ,rgb(91, 32, 32));
+    }
+  </style>
+</head>
+<body>
+    <div class="login">
+      <div class="left">
+        <img src="https://i.pinimg.com/1200x/dd/e2/ae/dde2ae55d938bdcfffda377b4e4e7f79.jpg" alt="">
+      </div>
+      <div class="right">
+        <h1>Welcome</h1>
+        <div class="input">
+          <label for="frist">Frist Name</label>
+          <input type="frist name" id="frist" placeholder="Frist Name" />
+        </div>
+        <div class="input">
+          <label for="frist">Last Name</label>
+          <input type="frist name" id="frist" placeholder="Last Name" />
+        </div>
+        <div class="input">
+          <label for="email">Email:</label>
+          <input type="frist name" id="email" placeholder="Email" />
+        </div>
+        <div class="btn">
+          <a href="./Skincar.html">Login</a>
+        </div>
+      </div>
+    </div>
+  
+</body>
+</html>
